@@ -12,3 +12,15 @@ nav ul {
 footer {
     background : green;
 }
+
+.button {
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: darkblue;
+}
